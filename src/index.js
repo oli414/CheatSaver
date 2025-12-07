@@ -24,6 +24,8 @@ const BooleanOptions = [
 
     "disableClearanceChecks",
     "buildInPauseMode",
+    "allowRegularPathAsQueue",
+    "allowSpecialColourSchemes",
     "sandboxMode",
     "neverendingMarketing",
 
